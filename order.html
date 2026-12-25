@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- Source: ChatGPT-assisted student project, Mello Coffee. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My order | Mello Coffee</title>
+  <link rel="icon" href="images/cup.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="cart.js" defer></script>
+  <script src="order.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="logo" href="index.html"><img src="images/cup.svg" width="44" alt="">Mello</a>
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="visit.html">Visit us</a>
+      </div>
+      <a class="button bag" href="order.html" aria-current="page">
+        <img src="images/bag.svg" width="20" alt="">My order <span id="count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap" id="checkout">
+      <h1>Your order</h1>
+      <div class="checkout">
+        <div>
+          <h2>Items</h2>
+          <div id="items"></div>
+          <p class="total">Total <strong id="total">$0.00</strong></p>
+          <a href="menu.html">Back to menu</a>
+
+          <section id="saved-orders" hidden>
+            <h2>Saved orders</h2>
+            <p class="note">Saved in this browser only.</p>
+            <div id="saved-list"></div>
+          </section>
+        </div>
+
+        <form id="pickup-form" novalidate>
+          <h2>Pickup details</h2>
+          <label for="customer">Pickup name</label>
+          <input id="customer" type="text" maxlength="40" placeholder="Your first name" required>
+          <label for="day">Pickup date</label>
+          <input id="day" type="date" aria-describedby="day-error" required>
+          <p id="day-error" role="alert"></p>
+          <fieldset class="pickup-time">
+            <legend>Pickup time (24-hour)</legend>
+            <div class="clock">
+              <select id="hour" aria-label="Hour" required>
+                <option value="">Hour</option>
+              </select>
+              <span aria-hidden="true">:</span>
+              <select id="minute" aria-label="Minute" required>
+                <option value="">Minute</option>
+              </select>
+            </div>
+          </fieldset>
+          <p class="note">Pickup 24/7. Allow 15 minutes for preparation.</p>
+          <p id="error" role="alert"></p>
+          <button class="button" type="submit">Place demo order</button>
+          <p class="note">Practice only. No order or payment is sent.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- This separate ticket replaces the form after a successful order. -->
+    <section id="receipt" hidden>
+      <div class="ticket">
+        <div class="ticket-top">
+          <span class="logo"><img src="images/cup.svg" width="34" alt="">Mello</span>
+          <strong>Pickup receipt</strong>
+        </div>
+
+        <div class="ticket-body">
+          <h1 id="confirmed" tabindex="-1">Order confirmed</h1>
+          <p class="pickup-number">Pickup number <strong id="order-number"></strong></p>
+
+          <dl class="details">
+            <dt>Pickup name</dt>
+            <dd id="receipt-name"></dd>
+            <dt>Date</dt>
+            <dd id="receipt-date"></dd>
+            <dt>Time</dt>
+            <dd id="receipt-time"></dd>
+          </dl>
+
+          <table aria-label="Order summary">
+            <thead>
+              <tr>
+                <th scope="col">Item</th>
+                <th scope="col">Qty</th>
+                <th scope="col">Amount</th>
+              </tr>
+            </thead>
+            <tbody id="summary"></tbody>
+          </table>
+
+          <p class="total">Total <strong id="receipt-total"></strong></p>
+          <p class="note">Demo only. No order or payment was sent.</p>
+        </div>
+      </div>
+
+      <div class="receipt-actions">
+        <button id="save" type="button">Save order</button>
+        <a class="button" href="menu.html">Order again</a>
+      </div>
+      <p class="note" id="save-status" role="status"></p>
+      <a id="back-to-order" href="order.html">Back to My order</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mello Coffee · Phnom Penh</p>
+    <p>Photos on Unsplash by
+      <a href="https://unsplash.com/photos/glass-cup-filled-with-ice-latte-on-tabletop-L-sm1B4L1Ns">Demi DeHerrera</a>,
+      <a href="https://unsplash.com/photos/white-ceramic-teacup-filled-of-matcha-tea-Z-hvocTfR_s">Jason Leung</a>,
+      <a href="https://unsplash.com/photos/a-bunch-of-croissants-that-are-on-a-table-sqkXyyj4WdE">Conor Brown</a>,
+      <a href="https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-SAcEWGdT0SM">Zac Sopak</a>,
+      <a href="https://unsplash.com/photos/a-cup-of-coffee-with-latte-art-on-a-saucer-T3fFz5W0Foc">nameless 3791</a>,
+      <a href="https://unsplash.com/photos/a-group-of-cookies-7QGrloNqx6w">James Trenda</a>
+    </p>
+  </footer>
+</body>
+</html>

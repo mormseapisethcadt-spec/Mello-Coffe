@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Source: ChatGPT-assisted student project, Mello Coffee. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Mello Coffee</title>
+  <link rel="icon" href="images/cup.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="cart.js" defer></script>
+  <script src="menu.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="logo" href="index.html"><img src="images/cup.svg" width="44" alt="">Mello</a>
+      <div class="links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="visit.html">Visit us</a>
+      </div>
+      <a class="button bag" href="order.html">
+        <img src="images/bag.svg" width="20" alt="">My order <span id="count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-photo" src="images/break.jpg" alt="Coffee and a croissant on a café table beside an open book">
+      <div class="intro">
+        <h1>Cappuccino<br>&amp; croissant</h1>
+        <button id="add-pair">Add both · <span id="pair-price"></span></button>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-heading">
+        <h2>Café favorites<img src="images/rays.svg" width="32" alt=""></h2>
+        <a href="menu.html">View full menu</a>
+      </div>
+      <!-- menu.js displays the first three products here. -->
+      <div class="products" id="favorites"></div>
+    </section>
+
+    <p class="location">
+      <img src="images/pin.svg" alt="" width="19">
+      <a href="visit.html">Pickup near CADT</a> · Open 24 hours
+    </p>
+  </main>
+
+  <div class="notice" id="notice" role="status" hidden>
+    <span id="message"></span> <a href="order.html">View order</a>
+  </div>
+
+  <footer>
+    <p>Mello Coffee · Phnom Penh</p>
+    <p>Photos on Unsplash by
+      <a href="https://unsplash.com/photos/latte-croissant-and-book-on-cafe-table-1k7TnX5GAww">Rizky Subagja</a>,
+      <a href="https://unsplash.com/photos/glass-cup-filled-with-ice-latte-on-tabletop-L-sm1B4L1Ns">Demi DeHerrera</a>,
+      <a href="https://unsplash.com/photos/white-ceramic-teacup-filled-of-matcha-tea-Z-hvocTfR_s">Jason Leung</a>,
+      <a href="https://unsplash.com/photos/a-bunch-of-croissants-that-are-on-a-table-sqkXyyj4WdE">Conor Brown</a>
+    </p>
+  </footer>
+</body>
+</html>
