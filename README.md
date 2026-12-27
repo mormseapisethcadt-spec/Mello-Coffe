@@ -14,4 +14,4 @@ Add two iced lattes and one butter croissant. My order should display $6.75. Use
 
 ## Credits
 
-Photos are credited to the photographers in each page footer. Font licenses are in the fonts folder. ChatGPT assisted with the code and SVG illustrations, as noted in the project source.
+Photos are credited to the photographers in each page footer. Font licenses are in the fonts folder.
