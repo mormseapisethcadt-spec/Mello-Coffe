@@ -1,4 +1,3 @@
-// Source: ChatGPT-assisted example for Mello Coffee.
 // All pages use this file. The first three items also appear on Home.
 const products = [
   {

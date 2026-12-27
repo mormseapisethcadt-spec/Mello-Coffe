@@ -1,4 +1,3 @@
-// Source: ChatGPT-assisted example for Mello Coffee.
 const items = document.getElementById("items");
 const form = document.getElementById("pickup-form");
 const error = document.getElementById("error");

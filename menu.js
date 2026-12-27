@@ -1,4 +1,3 @@
-// Source: ChatGPT-assisted example for Mello Coffee.
 // The Home and Menu pages share the same product cards.
 const favorites = document.getElementById("favorites");
 const menu = document.getElementById("menu");
